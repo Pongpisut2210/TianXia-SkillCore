@@ -1,0 +1,30 @@
+.skill-wheel {
+  position: relative;
+  margin: 0 auto;
+  border-radius: 50%;
+}
+
+.skill-wheel-center-title {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 32px;
+  font-weight: bold;
+  color: #fff;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.skill-wheel-slot {
+  position: absolute;
+}
+
+.skill-wheel-slot-empty {
+  width: 120px;
+  height: 120px;
+  opacity: 0.85;
+  background: #222;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px 0 rgba(0,0,0,0.5);
+}
